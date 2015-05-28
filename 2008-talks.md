@@ -17,20 +17,20 @@ ITT Harrisburg Campus
 
 [Schedule](https://github.com/cposc/cposc/blob/master/media/2008/cposc2008-schedule.pdf)
 
-===== Photos =====
+## Photos ##
 
 [Flickr set](http://www.flickr.com/photos/malaclypse/sets/72157608211706173)
 
-===== Speakers =====
+## Speakers ##
 
 The Call For Participation began on May 1, 2008 and ended on July 11, 2008. Selected speakers were notified no later than July 25, 2008.
 
-==== Andy Blyler ====
-//Asterisk in the Work Place// 
+### Andy Blyler ###
+__Asterisk in the Work Place__ 
 
 Andy Blyler began dabbling with programming and web site design in middle school when he created a web page for the student council. During high school he became a CCNA and won second place in the informational web site category in the 1999 Pennsylvania State Computer Fair. Since then, Andy has worked for many different technology companies and is well versed in Linux as well as Windows. Currently, he works for BitLeap in Carlisle, PA, where he is a Software Engineer and System Administrator.
 
-{{:2008:cposc2008-blyler-asterisk.pdf|}}
+https://github.com/cposc/cposc/blob/master/media/2008/cposc2008-blyler-asterisk.pdf
 
 ==== Vikram Dighe ====
 //CakePHP: A Primer//
