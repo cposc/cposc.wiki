@@ -11,3 +11,5 @@ If you need to add file, you can add a pull request for this directory: [https:/
 **Crypto Pitfalls** - [slides](https://github.com/explunit/crypto-pitfalls/blob/master/Presentation/Crypto-Pitfalls.pdf) and [demo code](https://github.com/explunit/crypto-pitfalls)
 
 **Intro to CSS Preprocessors** - [Zach Fedor](http://github.com/zachfedor) - [Slides](http://slides.com/zachfedor/css-preprocessors)
+
+**Full Stack Development w/ Meteor** - [Rob Fisher](https://github.com/rjfisher) - [Slides](http://rjfisher.github.io/CPOSC-2015-Meteor-Slides/#/) - [Code](https://github.com/rjfisher/CPOSC-2015-Meteor-Code)
