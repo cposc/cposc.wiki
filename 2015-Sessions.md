@@ -7,3 +7,5 @@ If you need to add file, you can add a pull request for this directory: [https:/
 **The Arch Way** - Jason Plum (WarheadsSE) [google slides](https://docs.google.com/presentation/d/1P1KDSif67-pF1PbH7-I4DV14mRHbYgWDUJo-rrPqbys/edit?usp=sharing)
 
 **Open Source and the Department of Veterans Affairs** - Mike Barlow [google slides](https://docs.google.com/presentation/d/1AAYoJYmGW2bcF6MArxxFx_GfWf-_fs-v8nVAOMgR_uY/edit?usp=sharing)
+
+**Crypto Pitfalls** - [slides](https://github.com/explunit/crypto-pitfalls/blob/master/Presentation/Crypto-Pitfalls.pdf) and [demo code](https://github.com/explunit/crypto-pitfalls)
