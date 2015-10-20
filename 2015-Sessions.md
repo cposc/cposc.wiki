@@ -15,3 +15,5 @@ If you need to add file, you can add a pull request for this directory: [https:/
 **Full Stack Development w/ Meteor** - [Rob Fisher](https://github.com/rjfisher) - [Slides](http://rjfisher.github.io/CPOSC-2015-Meteor-Slides/#/) - [Code](https://github.com/rjfisher/CPOSC-2015-Meteor-Code)
 
 **You Don't Know Node.js** — [Azat Mardan](http://webapplog.com) - [Slides](https://github.com/azat-co/you-dont-know-node/blob/master/README.pdf) - [Code](https://github.com/azat-co/you-dont-know-node/tree/master/code)
+
+**Urban Legends: What You Code Makes You Who You Are** - [PJ Hagerty](http://iampj.xyz) - [Slides](https://slidr.io/aspleenic/urban-legends-what-you-code-makes-you-who-you-are-cposc-2015#1)
