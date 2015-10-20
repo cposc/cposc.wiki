@@ -13,3 +13,5 @@ If you need to add file, you can add a pull request for this directory: [https:/
 **Intro to CSS Preprocessors** - [Zach Fedor](http://github.com/zachfedor) - [Slides](http://slides.com/zachfedor/css-preprocessors)
 
 **Full Stack Development w/ Meteor** - [Rob Fisher](https://github.com/rjfisher) - [Slides](http://rjfisher.github.io/CPOSC-2015-Meteor-Slides/#/) - [Code](https://github.com/rjfisher/CPOSC-2015-Meteor-Code)
+
+**You Don't Know Node.js** — [Azat Mardan](http://webapplog.com) - [Slides](https://github.com/azat-co/you-dont-know-node/blob/master/README.pdf) - [Code](https://github.com/azat-co/you-dont-know-node/tree/master/code)
