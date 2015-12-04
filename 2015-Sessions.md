@@ -19,3 +19,5 @@ If you need to add file, you can add a pull request for this directory: [https:/
 **Urban Legends: What You Code Makes You Who You Are** - [PJ Hagerty](http://iampj.xyz) - [Slides](https://slidr.io/aspleenic/urban-legends-what-you-code-makes-you-who-you-are-cposc-2015#1)
 
 **Why Aren't Schools Using Open Source Software?** — [Charlie Reisinger](https://twitter.com/charlie3) - [Red Hat Video](https://www.youtube.com/watch?v=Nj3dGK3c4nY) - [Penn Manor Technology Resources](http://technology.pennmanor.net)
+
+**OMG How Do I Start An Open Source Project?** -- [Don Schenck](https://twitter.com/DonSchenck) - [Slides](https://github.com/DonSchenck/OMG-how-do-I-start-an-open-source-project)
