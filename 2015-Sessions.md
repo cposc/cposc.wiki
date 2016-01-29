@@ -4,6 +4,8 @@ Add links to sessions to this page.
 
 If you need to add file, you can add a pull request for this directory: [https://github.com/cposc/cposc/tree/master/2015-Sessions](https://github.com/cposc/cposc/tree/master/2015-Sessions)
 
+**Android Development in an Imperfect World** - Bob Igo [slides](http://bob.igo.name/?p=288)
+
 **The Arch Way** - Jason Plum (WarheadsSE) [google slides](https://docs.google.com/presentation/d/1P1KDSif67-pF1PbH7-I4DV14mRHbYgWDUJo-rrPqbys/edit?usp=sharing)
 
 **Open Source and the Department of Veterans Affairs** - Mike Barlow [google slides](https://docs.google.com/presentation/d/1AAYoJYmGW2bcF6MArxxFx_GfWf-_fs-v8nVAOMgR_uY/edit?usp=sharing)
