@@ -23,3 +23,5 @@ If you need to add file, you can add a pull request for this directory: [https:/
 **Why Aren't Schools Using Open Source Software?** — [Charlie Reisinger](https://twitter.com/charlie3) - [Red Hat Video](https://www.youtube.com/watch?v=Nj3dGK3c4nY) - [Penn Manor Technology Resources](http://technology.pennmanor.net)
 
 **OMG How Do I Start An Open Source Project?** -- [Don Schenck](https://twitter.com/DonSchenck) - [Slides](https://github.com/DonSchenck/OMG-how-do-I-start-an-open-source-project)
+
+**Everything You Never Knew You Wanted to Ask about Time Series Databases** -- [Brad Lhotsky](https://github.com/reyjrar) - [Slides](https://speakerdeck.com/reyjrar/everything-you-never-knew-you-wanted-to-ask-about-time-series-databases)
