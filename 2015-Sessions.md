@@ -25,3 +25,5 @@ If you need to add file, you can add a pull request for this directory: [https:/
 **OMG How Do I Start An Open Source Project?** -- [Don Schenck](https://twitter.com/DonSchenck) - [Slides](https://github.com/DonSchenck/OMG-how-do-I-start-an-open-source-project)
 
 **Everything You Never Knew You Wanted to Ask about Time Series Databases** -- [Brad Lhotsky](https://github.com/reyjrar) - [Slides](https://speakerdeck.com/reyjrar/everything-you-never-knew-you-wanted-to-ask-about-time-series-databases)
+
+**ECMAScript 2015: Not Your Grandpa's JavaScript** -- [Court Ewing](twitter.com/courtewing) - [Slides](https://github.com/cposc/cposc/raw/master/2015-Sessions/ecmascript2015.pdf)
