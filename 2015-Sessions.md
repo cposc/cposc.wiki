@@ -26,4 +26,4 @@ If you need to add file, you can add a pull request for this directory: [https:/
 
 **Everything You Never Knew You Wanted to Ask about Time Series Databases** -- [Brad Lhotsky](https://github.com/reyjrar) - [Slides](https://speakerdeck.com/reyjrar/everything-you-never-knew-you-wanted-to-ask-about-time-series-databases)
 
-**ECMAScript 2015: Not Your Grandpa's JavaScript** -- [Court Ewing](twitter.com/courtewing) - [Slides](https://github.com/cposc/cposc/raw/master/2015-Sessions/ecmascript2015.pdf)
+**ECMAScript 2015: Not Your Grandpa's JavaScript** -- [Court Ewing](https://twitter.com/courtewing) - [Slides](https://github.com/cposc/cposc/raw/master/2015-Sessions/ecmascript2015.pdf)
