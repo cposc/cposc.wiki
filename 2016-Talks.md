@@ -15,5 +15,23 @@ Check out the slide decks from this year's speakers:
 
 **Building an Accessible Wordpress Site** — Gian Wild [slides](https://drive.google.com/file/d/0B-piUprOgxszSkRTekZRQ1NSNkdId2JCdTNIcVJBdEM0MHBV/view?usp=sharing) | [Twitter](https://twitter.com/accessibilityoz)
 
-**Determining Hardware for your Workload** – Mike Newswanger [slides](https://drive.google.com/file/d/0B-piUprOgxszNUFMZ3pJTTN5OVlER3JlU0ZYanJFOTJWNHN3/view?usp=sharing)
+**Determining Hardware for your Workload** – Mike Newswanger [slides](https://drive.google.com/file/d/0B-piUprOgxszNUFMZ3pJTTN5OVlER3JlU0ZYanJFOTJWNHN3/view?usp=sharing) | [Twitter](https://twitter.com/mnewswanger)
+
+**A Brief Introduction to GNU Screen** – Bob Murphy [slides](https://drive.google.com/file/d/0B-piUprOgxszRU0wdHB4cmdKTGcwRTZVcmdvUUVGdVhJZ3ZJ/view?usp=sharing)
+
+**AR/VR Opportunities for Developers** – Mahesh Chand [slides](https://1drv.ms/p/s!AqV1CghsFp9hhKQUIHfRmEb_ZtTekQ) | [Twitter](https://twitter.com/mcbeniwal)
+
+**Agile is a 4-Letter Word** – Jen Kreiger [slides](https://drive.google.com/file/d/0B-piUprOgxszaWViWFhCM2VtTkE/view?usp=sharing) | [Twitter](https://twitter.com/mrry550)
+
+**Improving Team Communication** – Rosco Schock [slides](https://drive.google.com/file/d/0B-piUprOgxszRlZNR1ZuUzdXdnM/view?usp=sharing)
+
+**How to Design a Product People Love** – Pete Kistler [slides](https://drive.google.com/file/d/0B-piUprOgxszeVlYSHlwbHBzSFE/view?usp=sharing) | [Twitter](https://twitter.com/pete_kistler)
+
+**UX for Nothing (And UI for Free)** – Rich Everts [slides](http://richardeverts.com/cposc-2016-talk-user-experience-free/) | [Twitter](https://twitter.com/RichEverts)
+
+**Online/Offline Equivalence: What Our Interplanetary Tomorrow Can Teach Us About Building Apps Today** – Chad Ostrowski [slides](https://draftin.com/documents/927417?token=mLskvfT161FGLCFpIYMNrB5ZYZNaPgnr5FEWo4Oc2xSuPeQw55U88X-EWtvDz6YnJVWWpoKJyoaS33LM2PcRmFY) | [Twitter](https://twitter.com/chadoh)
+
+**Slides for Path to Your First Pull Request** – Lisa Yoder [slides](https://github.com/lisli/CPOSC-Path-to-PR) | [Twitter](https://twitter.com/_lisli)
+
+
 
