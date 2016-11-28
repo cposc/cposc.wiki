@@ -15,3 +15,5 @@ Check out the slide decks from this year's speakers:
 
 **Building an Accessible Wordpress Site** — Gian Wild [slides](https://drive.google.com/file/d/0B-piUprOgxszSkRTekZRQ1NSNkdId2JCdTNIcVJBdEM0MHBV/view?usp=sharing) | [Twitter](https://twitter.com/accessibilityoz)
 
+**Determining Hardware for your Workload** – Mike Newswanger [slides](https://drive.google.com/file/d/0B-piUprOgxszNUFMZ3pJTTN5OVlER3JlU0ZYanJFOTJWNHN3/view?usp=sharing)
+
