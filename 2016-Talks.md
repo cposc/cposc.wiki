@@ -33,5 +33,5 @@ Check out the slide decks from this year's speakers:
 
 **Slides for Path to Your First Pull Request** – Lisa Yoder [slides](https://github.com/lisli/CPOSC-Path-to-PR) | [Twitter](https://twitter.com/_lisli)
 
-
+**Make Music with JACK and Friends** – Tim Freund [slides](https://docs.google.com/presentation/d/1Zo2AWHBJ_CRMXrfPG3NEjlkfdEgoLAQAnHGDJUGjpus/edit#slide=id.p) | [Twitter](https://twitter.com/timfreund)
 
