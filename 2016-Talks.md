@@ -35,3 +35,5 @@ Check out the slide decks from this year's speakers:
 
 **Make Music with JACK and Friends** – Tim Freund [slides](https://docs.google.com/presentation/d/1Zo2AWHBJ_CRMXrfPG3NEjlkfdEgoLAQAnHGDJUGjpus/edit#slide=id.p) | [Twitter](https://twitter.com/timfreund)
 
+**Modern Javascript Toolbelt** – Court Ewing [slides](https://epixa.github.io/cposc2016) | [Twitter](https://twitter.com/courtewing)
+
