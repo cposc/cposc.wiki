@@ -7,7 +7,7 @@ Check out the slide decks from this year's speakers:
 
 **Static Sites with Middleman** - Scott Savage [slides](https://www.snsavage.com/blog/2016/cpsoc_2016_static_sites_with_middleman.html) | [Twitter](https://twitter.com/snsavage)
 
-**.NET on Linux** - Don Schenck [slides](https://drive.google.com/open?id=0B-piUprOgxszYnY2ek8tZTZlX01oVE9VVlRVRThTYU1hZjZ3) | [Twitter](https://twitter.com/DonSchenck)
+**.NET on Linux** - Don Schenck [slides](https://drive.google.com/open?id=0B-piUprOgxszVUtVQ0hMbEpTcXZkMEZJMk1hLW9LN2tDM2hv) | [Twitter](https://twitter.com/DonSchenck)
 
 **The Future of Web Standards** - Mark Henderson [source](https://github.com/aphelionz/cposc2016) | [live](https://aphelionz.github.io/cposc2016/) | [Twitter](https://twitter.com/aphelionz)
 
